@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "description": "Buy groceries and cook dinner",
+    "status": "todo",
+    "createdAt": "2025-11-06T15:50:35.926332Z",
+    "updatedAt": "2025-11-06T15:50:35.926332Z"
+  },
+  {
+    "id": 2,
+    "description": "Learn Java I/O",
+    "status": "todo",
+    "createdAt": "2025-11-06T15:51:13.653247Z",
+    "updatedAt": "2025-11-06T15:51:13.653247Z"
+  }
+]
